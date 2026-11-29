@@ -1,0 +1,15 @@
+title: Surefire Vegan Recipes
+description: Archived recipes from surefirevegan.com
+theme: jekyll-theme-cayman
+plugins:
+  - jekyll-relative-links
+  - jekyll-optional-front-matter
+  - jekyll-readme-index
+  - jekyll-titles-from-headings
+relative_links:
+  enabled: true
+  collections: false
+exclude:
+  - raw/
+  - build_markdown.py
+  - .claude/
